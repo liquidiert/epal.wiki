@@ -3,3 +3,5 @@ Per default it creates a while loop, but when a for is in line (equal on wich po
 Usage:  
 ```
 loop (for) !iterator variable! [end condition]
+```
+!must stand here
