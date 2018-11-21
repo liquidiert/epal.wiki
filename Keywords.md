@@ -1,6 +1,6 @@
 - [main](https://github.com/liquidiert/epal/wiki/Main)
-- [class]
-- [func...]
+- [class](https://github.com/liquidiert/epal/wiki/class)
+- [func...](https://github.com/liquidiert/epal/wiki/func..)
 - [loop (while loop per default)](https://github.com/liquidiert/epal/wiki/loop)
 - [loop for](https://github.com/liquidiert/epal/wiki/loop)
 - [if](https://github.com/liquidiert/epal/wiki/if)
