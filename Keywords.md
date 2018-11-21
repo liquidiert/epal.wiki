@@ -4,7 +4,7 @@
 - [loop (while loop per default)](https://github.com/liquidiert/epal/wiki/loop)
 - [loop for](https://github.com/liquidiert/epal/wiki/loop)
 - [if](https://github.com/liquidiert/epal/wiki/if)
-- else 
-- elif
+- [else](https://github.com/liquidiert/epal/wiki/else) 
+- [elif](https://github.com/liquidiert/epal/wiki/elif)
 - switch
 - case 
