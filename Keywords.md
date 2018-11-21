@@ -1,4 +1,4 @@
-- [main](/epal/wiki/Main)
+- [main](liquidiert/epal/wiki/Main)
 - loop (while loop per default)
 - loop for
 - if
