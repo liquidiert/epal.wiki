@@ -1,0 +1,8 @@
+- main
+- loop (while loop per default)
+- loop for
+- if
+- else 
+- elif
+- switch
+- case 
