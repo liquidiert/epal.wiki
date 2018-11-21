@@ -4,4 +4,3 @@ Usage:
 ```
 loop (for) !iterator variable! [end condition]
 ```
-!must stand here
