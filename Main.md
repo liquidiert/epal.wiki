@@ -1,0 +1,1 @@
+The main keyword is the indicator for epal to start the execution of the programm
