@@ -1,3 +1,4 @@
+- [operators](https://github.com/liquidiert/epal/wiki/operators)
 - [main](https://github.com/liquidiert/epal/wiki/Main)
 - [class](https://github.com/liquidiert/epal/wiki/class)
 - [func...](https://github.com/liquidiert/epal/wiki/func...)
