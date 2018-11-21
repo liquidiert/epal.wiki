@@ -1,7 +1,7 @@
 - [main](https://github.com/liquidiert/epal/wiki/Main)
 - [loop (while loop per default)](https://github.com/liquidiert/epal/wiki/loop)
 - [loop for](https://github.com/liquidiert/epal/wiki/loop)
-- if
+- [if](https://github.com/liquidiert/epal/wiki/if)
 - else 
 - elif
 - switch
