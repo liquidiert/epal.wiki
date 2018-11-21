@@ -6,5 +6,5 @@
 - [if](https://github.com/liquidiert/epal/wiki/if)
 - [else](https://github.com/liquidiert/epal/wiki/else) 
 - [elif](https://github.com/liquidiert/epal/wiki/elif)
-- switch
-- case 
+- [switch](https://github.com/liquidiert/epal/wiki/switch)
+- [case](https://github.com/liquidiert/epal/wiki/case) 
