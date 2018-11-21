@@ -1,5 +1,6 @@
-- [operators](https://github.com/liquidiert/epal/wiki/operators)
 - [main](https://github.com/liquidiert/epal/wiki/Main)
+- [operators](https://github.com/liquidiert/epal/wiki/operators)
+- [comments](https://github.com/liquidiert/epal/wiki/comments)
 - [class](https://github.com/liquidiert/epal/wiki/class)
 - [func...](https://github.com/liquidiert/epal/wiki/func...)
 - [loop (while loop per default)](https://github.com/liquidiert/epal/wiki/loop)
