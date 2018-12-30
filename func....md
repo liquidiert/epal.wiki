@@ -5,7 +5,7 @@ func [name] [params]
 or 
 funcint [name] [params], funcstr [name] [params], ...
 ```
-Supported types (also what to put after func):
+Supported types (also func return type):
 - int
 - str
 - float
