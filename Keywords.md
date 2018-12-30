@@ -1,3 +1,4 @@
+- [include](https://github.com/liquidiert/epal/wiki/include)
 - [main](https://github.com/liquidiert/epal/wiki/Main)
 - [operators](https://github.com/liquidiert/epal/wiki/operators)
 - [comments](https://github.com/liquidiert/epal/wiki/comments)
